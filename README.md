@@ -32,9 +32,22 @@ Bilecik Şeyh Edebali Üniversitesi, Bilgisayar Mühendisliği Bölümü, Bitirm
 ## Klasörler
 
 ```
-mobil_uygulama/   Android Studio projesi (model ve besin tablosu app/src/main/assets içinde)
-egitim/           Python kodları: veri hazırlama, eğitim, test, ONNX'e aktarma, tahmin görselleri
+mobil_uygulama/                 Android Studio projesi (model ve besin tablosu app/src/main/assets içinde)
+egitim/
+  01_veri_hazirlama/            Dosya adlarını düzenleme, normalize etme, 80/10/10 bölme
+  02_ilk_egitim_donuk/          İlk eğitimler (yalnız son katman), kopya fotoğraf kontrolü ve temizliği
+  03_ince_ayar_1blok/           Son 1 blok açık ince ayar
+  04_batch_denemesi/            Batch size denemesi
+  05_kendi_cnn/                 Sıfırdan tasarlanan CNN'ler (derin ve geniş)
+  06_ara_katman_adamw/          3 ve 5 blok açık, AdamW denemeleri (seçilen model)
+  07_yolo/                      YOLO26n-cls eğitimi
+  08_kendi_cnn_batch/           Kendi CNN için batch size denemesi
+  09_test/                      Seçilen modellerin test kümesinde ölçülmesi
+  10_grafikler/                 Rapordaki grafikler
+  11_uygulamaya_aktarma/        ONNX'e aktarma, örnek tahmin görselleri, internet fotoğrafı testi
 ```
+
+Her klasördeki `egitN.py` dosyası o aşamanın eğitim kodu, `ortakN.py` ise ortak fonksiyonlarıdır (model kurma, ön işleme, veri yükleyiciler).
 
 ## Çalıştırma
 
