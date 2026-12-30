@@ -1,0 +1,20 @@
+{
+  "model": "EfficientNet-B0 (5 blok, AdamW)",
+  "girdi": "1x3x224x224, RGB, float32",
+  "on_isleme": {
+    "kisa_kenar": 256,
+    "merkez_kirp": 224,
+    "ortalama": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "cikti": "1x102 olasılık (softmax)",
+  "val_acc": 0.867212369258754
+}

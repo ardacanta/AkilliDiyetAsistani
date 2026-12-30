@@ -1,0 +1,23 @@
+# Android
+.gradle/
+.kotlin/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python
+__pycache__/
+*.pyc
+*.pt
+*.pth
+sonuclar*/
+
+# Veri kümesi ve büyük dosyalar
+veri*/
+Turkish*/
+*.zip
